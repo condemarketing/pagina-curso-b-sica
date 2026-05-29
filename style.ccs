@@ -1,0 +1,21 @@
+/* Estilo para la tarjeta completa */
+.tarjeta {
+  background: #6fc1b1;        /* Fondo azul muy clarito */
+  padding: 20px;              /* Espacio interno */
+  border-radius: 15px;        /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra suave */
+  max-width: 400px;           /* Ancho máximo */
+  margin: 20px auto;          /* Centrar horizontalmente */
+  font-family: Arial, sans-serif; /* Letra legible */
+  text-align: center;         /* ✅ Centra todo el contenido interno (texto, img, botones) */
+}
+
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* Evita deformación */
+}
+
+.tarjeta ul {
+  list-style-position: inside; /* Mantiene los puntos dentro del flujo centrado */  
+}
